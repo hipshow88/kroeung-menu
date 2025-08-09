@@ -7,6 +7,11 @@ import Image from 'next/image';
 
 const categories = [
   {
+    key: 'Breakfast',
+    label: 'Breakfast',
+    url: 'https://heyzine.com/flip-book/8e8c132414.html'
+  },
+  {
     key: 'lunch_dinner',
     label: 'Lunch / Dinner',
     url: 'https://heyzine.com/flip-book/8e8c132414.html'
@@ -61,7 +66,7 @@ export default function MenuPage() {
             href='https://t.me/yisangrestaurant'
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#1fbe47]'
+            className='transition hover:text-[#e70000]'
           >
             <FaTelegram size={28} />
           </a>
@@ -70,7 +75,7 @@ export default function MenuPage() {
 '
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#1fbe47]'
+            className='transition hover:text-[#e70000]'
           >
             <FaFacebook size={28} />
           </a>
@@ -79,7 +84,7 @@ export default function MenuPage() {
 '
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#1fbe47]'
+            className='transition hover:text-[#e70000]'
           >
             <FaInstagram size={28} />
           </a>
@@ -87,7 +92,7 @@ export default function MenuPage() {
             href='https://www.tiktok.com/@yisangchineserestaurant?_t=ZS-8yfP2aEmgdM&_r=1'
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#1fbe47]'
+            className='transition hover:text-[#e70000]'
           >
             <FaTiktok size={28} />
           </a>
