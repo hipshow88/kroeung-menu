@@ -66,7 +66,7 @@ export default function MenuPage() {
             href='https://t.me/yisangrestaurant'
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#e70000]'
+            className='transition hover:text-[#00e732]'
           >
             <FaTelegram size={28} />
           </a>
@@ -75,7 +75,7 @@ export default function MenuPage() {
 '
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#e70000]'
+            className='transition hover:text-[#00e732]'
           >
             <FaFacebook size={28} />
           </a>
@@ -84,7 +84,7 @@ export default function MenuPage() {
 '
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#e70000]'
+            className='transition hover:text-[#00e732]'
           >
             <FaInstagram size={28} />
           </a>
@@ -92,7 +92,7 @@ export default function MenuPage() {
             href='https://www.tiktok.com/@yisangchineserestaurant?_t=ZS-8yfP2aEmgdM&_r=1'
             target='_blank'
             rel='noopener noreferrer'
-            className='transition hover:text-[#e70000]'
+            className='transition hover:text-[#00e732]'
           >
             <FaTiktok size={28} />
           </a>
